@@ -1,5 +1,5 @@
 #!name = proxy-classical
-#!date = 2026-11-30 07:43:14
+#!date = 2026-12-01 15:36:05
 #!
 payload:
   - DOMAIN-SUFFIX,v1.ax
