@@ -1,6 +1,6 @@
 {
-  "categories": 1567,
-  "domain_entries": 540043,
+  "categories": 1570,
+  "domain_entries": 541370,
   "required_categories": [
     "apple",
     "apple-cn",
@@ -16,9 +16,9 @@
     "private"
   ],
   "source": "Loyalsoldier/v2ray-rules-dat",
-  "upstream_sha256": "a7e6e8ff119ac19cc364cb1709083a9f821f5582992f83eee57a011278d61364",
-  "upstream_bytes": 11658668,
-  "upstream_categories": 1565,
-  "upstream_domain_entries": 539522,
+  "upstream_sha256": "5f7d7a179ada8f17ffb77f9189665a8a54aad39d46ec5e9fafd75b62a3e0c680",
+  "upstream_bytes": 11692435,
+  "upstream_categories": 1568,
+  "upstream_domain_entries": 540849,
   "upstream_preserved_byte_for_byte": true
 }

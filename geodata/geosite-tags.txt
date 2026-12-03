@@ -232,6 +232,7 @@ category-browser-!cn
 category-cas
 category-cdn-!cn
 category-cdn-cn
+category-cn-expat
 category-collaborate-cn
 category-communication
 category-companies
@@ -912,6 +913,7 @@ meituan
 meizu
 messenger
 meta
+meta-ai
 metabrainz
 metacritic
 metart
@@ -1228,6 +1230,7 @@ skillshare
 sky
 skyeng
 skyperfect
+skyworth
 slack
 slideshare
 sling
