@@ -1,5 +1,5 @@
 #!name = proxy-classical
-#!date = 2026-12-10 14:05:25
+#!date = 2026-12-11 14:40:50
 #!
 payload:
   - DOMAIN-SUFFIX,v1.ax
@@ -30,3 +30,4 @@ payload:
   - DOMAIN-SUFFIX,fengbao13.com
   - DOMAIN-SUFFIX,xn--74qy8dk4drvg29x.com
   - DOMAIN-SUFFIX,xn--rhqp87dfoiv9a830g.com
+  - DOMAIN-SUFFIX,svip.czzyplay.com
