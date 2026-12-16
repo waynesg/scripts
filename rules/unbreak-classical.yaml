@@ -1,5 +1,5 @@
 #!name = unbreak-classical
-#!date = 2026-12-15 19:15:55
+#!date = 2026-12-16 11:34:35
 #!
 payload:
   - DOMAIN-SUFFIX,movie.douban.com
