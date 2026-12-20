@@ -638,6 +638,7 @@ google-scholar
 google-trust-services
 googlefcm
 goproxy
+goqsystem
 gracg
 grafanalabs
 grapheneos
