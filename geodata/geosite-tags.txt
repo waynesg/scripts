@@ -954,6 +954,7 @@ motorola
 movefree
 moxing
 mozilla
+mrbeast
 msi
 msn
 mts-ru
