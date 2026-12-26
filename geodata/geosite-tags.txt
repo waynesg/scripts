@@ -229,6 +229,7 @@ category-betting-ru
 category-blog-cn
 category-bourse-ir
 category-browser-!cn
+category-captcha
 category-cas
 category-cdn-!cn
 category-cdn-cn
