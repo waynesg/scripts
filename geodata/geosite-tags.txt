@@ -906,6 +906,7 @@ mcdonalds
 mdn
 meadjohnson
 mediachinesegroup
+mediascope-ru
 medium
 meduza
 mega
@@ -1420,6 +1421,7 @@ uoliv
 upai
 usersdrive
 uu-chat
+v2ex
 v2ray
 v8
 vancl
@@ -1525,6 +1527,7 @@ xueersi
 xueqiu
 xunlei
 xvideos
+yadro
 yahoo
 yandex
 ycombinator
