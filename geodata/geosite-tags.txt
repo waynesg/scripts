@@ -1170,6 +1170,7 @@ reuters
 rferl
 riot
 roblox
+roborock
 rockstar
 roku
 rossiyasegodnya
@@ -1298,6 +1299,7 @@ subscene
 suishouji
 sumkoo
 suning
+suno
 supercell
 supersonic
 surflite
