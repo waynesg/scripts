@@ -1,2 +1,2 @@
-Loyalsoldier/v2ray-rules-dat release 202612300323
-upstream-sha256 24de91c4c32051e2f8425a6596b3575374b3afe5a1fd22379d394451d78c977e
+Loyalsoldier/v2ray-rules-dat release 202612312203
+upstream-sha256 908330c5c5a0febb2049a21e38399638171241d2f8ddd8b8b71f42acad227243

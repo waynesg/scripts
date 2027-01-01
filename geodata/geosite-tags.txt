@@ -808,6 +808,7 @@ khanacademy
 kick
 kindle
 kindle4rss
+kingdee
 kingkonglive
 kingsoft
 kinopoisk
@@ -996,6 +997,7 @@ nexitally
 nexo
 nexon
 nexusmods
+nfnews
 nga
 nginx
 ngrok
@@ -1523,6 +1525,7 @@ xiaoyuzhou
 ximalaya
 xingkongwuxianmedia
 xingrz
+xinhua
 xnxx
 xtom
 xueersi
